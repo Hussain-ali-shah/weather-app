@@ -1,0 +1,615 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lobster&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Fira Sans", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  /* overflow-x: hidden; */
+}
+.container{
+    height: 100vh;
+    width: 100vw;
+    background : linear-gradient(#FCFCFC ,#97DFF5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.container2{
+    height: 100vh;
+    width: 100vw;
+    background : linear-gradient(#97DFF5,#FCFCFC );
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.container3{
+    height: 100vh;
+    width: 100vw;
+    background : linear-gradient(#FCFCFC ,#97DFF5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.waether-box{
+    height: 70vh;
+    width: 45vw;
+    background: linear-gradient(#ACEAFC, #FCFCFC);
+    border-radius: 10%;
+    border: 2px solid rgb(206, 231, 247);
+}
+.moreBox{
+    height: 60vh;
+    width: 45vw;
+}
+.box{
+    height: 5vh;
+    width: 40vw;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+.input-box{
+    height: 25px;
+    width: 220px;
+}
+.search-button{
+    height: 25px;
+    width: 60px;
+    background: linear-gradient(#FCFCFC, #14b5e7);
+    border: none;
+}
+.box01{
+   height: 15vh;
+   width: 100vw;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+}
+.main-container{
+    height: 85vh;
+    width: 100vw;
+    display: flex;
+    justify-content: space-around;
+}
+.left{
+    height: 70vh;
+    width: 27vw;
+     display: flex;
+ justify-content: center;
+ align-items: center;
+}
+.right{
+    height: 70vh;
+    width: 25vw;
+}
+h1{
+    font-size: 60px;
+    color: rgb(13, 172, 225);
+}
+h4{
+    font-size: 30px;
+    color: rgb(89, 125, 137);
+}
+.box-gent{
+    height: 30vh;
+    width: 45vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.city{
+    font-size: 35px;
+     color: #0aa4a2;
+
+}
+.hello{
+    height: 200px;
+    width: 200px;
+    border-radius: 60%;
+    display: flex;
+    flex-direction: column;
+}
+.more-box{
+    width: 280px;
+    display: flex;
+   justify-content: right;
+   color: #0aa4a2;
+   font-size: 20px;
+   position: relative;
+   top: -30px;
+}
+.up-main{
+    height: 7vh;
+    width: 45vw;
+    display: flex;
+    justify-content: space-around;
+}
+.up-main1{
+    height: 4vh;
+    width: 45vw;
+    display: flex;
+    justify-content: space-around;
+}
+.up-main2{
+    height: 4vh;
+    width: 45vw;
+    display: flex;
+    justify-content: space-around;
+}
+.up-main3{
+    height: 7vh;
+    width: 45vw;
+    display: flex;
+    justify-content: space-around;
+}
+.upBOx{
+    height: 60px;
+    width: 90px;
+    background-size: 55px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Text{
+    width: 40vw;
+    position: relative;
+    left: 20px;
+    font-size: 13px;
+    color: rgb(157, 106, 3);
+}
+.Text2{
+    width: 40vw;
+    position: relative;
+    left: 20px;
+    font-size: 13px;
+    color: rgb(157, 106, 3);
+}
+.weekBox{
+   height: 7vh;
+    width: 45vw;
+    display: flex;
+    justify-content: space-around; 
+}
+.weekBox2{
+   height: 3vh;
+    width: 45vw;
+    display: flex;
+    justify-content: space-around; 
+    font-size: 13px;
+}
+.weekBox3{
+   height: 3vh;
+    width: 45vw;
+    display: flex;
+    justify-content: space-around; 
+    font-size: 13px;
+}
+.img-weather{
+    height: 50px;
+    width: 90px;
+    background-size: 55px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.weekName{
+    height: 3vh;
+    width: 45vw;
+    display: flex;
+    justify-content: space-around;
+}
+.humadity-box{
+    height: 20vw;
+    width: 25vw;
+    border-radius: 18%;
+   background: linear-gradient(#ACEAFC, #FCFCFC);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.img-box{
+    height: 200px;
+    width: 180px;
+   background-image: url(img/hremoe.png);
+   background-size: cover;
+   background-position: center;
+}
+.text-box{
+ height: 200px;
+ width: 100px;
+ font-size: 22px;
+ display: flex;
+ justify-content: center;
+ flex-direction: column;
+text-align: center;
+}
+.wind-main{
+    height: 20vw;
+    width: 25vw;
+    border-radius: 18%;
+   background: linear-gradient(#ACEAFC, #FCFCFC);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.main-box-1{
+    height: 270px;
+    width: 60px;
+    flex-direction: column;
+    display: flex;
+    justify-content: space-between;
+}
+.main-box-2{
+    height: 270px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main-center{
+    height: 200px;
+    width: 200px;
+    display: flex;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main-box-3{
+    height: 270px;
+    width: 60px;
+    flex-direction: column;
+    display: flex;
+    justify-content: space-between;
+}
+
+.AirDec{
+    height: 25px;
+    width: 60px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+   justify-content: center;
+}
+.radius{
+    height: 30px;
+    width: 30px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    transform : translate(-0%, 10%) rotate(0deg);
+  transition: transform 0.5s ease;
+}
+.arrowbox{
+    height: 170px;
+    width: 100px;
+    position: relative;
+    display:flex ;
+    flex-direction: column;
+   align-items: center;
+}
+.arrow{
+  position: absolute;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 20px solid rgb(9, 9, 9);
+}
+.needel{
+    height: 100px;
+    width: 10px;
+    position: relative;
+    top: 20px;
+    background-color: #04090a;
+}
+.mainLeft{
+ height: 70vh;
+ width: 27vw;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ flex-direction: column;
+ background: linear-gradient(#ACEAFC, #FCFCFC);
+border-radius: 10%;
+ border: 2px solid rgb(206, 231, 247);
+}
+.h1box{
+    height: 10vh;
+    width: 25vw;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.vasbox{
+    height: 55vh;
+    width: 23vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.showBox{
+    height: 5vh;
+    width: 27vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.scoreShow{
+    height: 5vh;
+    width: 15vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ebf6f6;
+}
+.vasiableBox{
+    height: 50vh;
+    width: 23vw;
+    display: flex;
+    justify-content: space-around;
+}
+.vas1{
+    height: 380px;
+    width: 20px;
+    background-color: #0b1c21;
+    position: absolute;
+    left: 30px;
+    bottom: 150px;
+}
+.vas2{
+    height: 350px;
+    width: 20px;
+    background-color: #0b1c21;
+    position: absolute;
+    bottom: 150px;
+     left: 60px;
+}
+.vas3{
+    height: 320px;
+    width: 20px;
+    background-color: #0b1c21;
+    position: absolute;
+    bottom: 150px;
+     left: 90px;
+}
+.vas4{
+    height: 290px;
+    width: 20px;
+    background-color: #0b1c21;
+    position: absolute;
+    bottom: 150px;
+     left: 120px;
+}
+.vas5{
+    height: 260px;
+    width: 20px;
+    background-color: #0b1c21;
+    position: absolute;
+    bottom: 150px;
+     left: 150px;
+}
+.vas6{
+    height: 230px;
+    width: 20px;
+    background-color: #0b1c21;
+    position: absolute;
+    bottom: 150px;
+     left: 180px;
+}
+.vas7{
+    height: 200px;
+    width: 20px;
+    background-color: #0b1c21;
+     position: absolute;
+    bottom: 150px;
+    left: 210px;
+}
+.vas8{
+    height: 170px;
+    width: 20px;
+    background-color: #0b1c21;
+     position: absolute;
+    bottom: 150px;
+    left: 240px;
+}
+.vas9{
+    height: 140px;
+    width: 20px;
+    background-color: #0b1c21;
+     position: absolute;
+    bottom: 150px;
+    left: 270px;
+}
+.vas10{
+    height: 110px;
+    width: 20px;
+    background-color: #0b1c21;
+     position: absolute;
+    bottom: 150px;
+    left: 300px;
+}
+.vas11{
+    height: 80px;
+    width: 20px;
+    background-color: #0b1c21;
+     position: absolute;
+    bottom: 150px;
+    left: 330px;
+}
+.vas12{
+    height: 50px;
+    width: 20px;
+    background-color: #0b1c21;
+     position: absolute;
+    bottom: 150px;
+    left: 360px;
+}
+.containerBox{
+     height: 70vh;
+    width: 75vw;
+    background: linear-gradient(#ACEAFC, #FCFCFC);
+    border-radius: 10%;
+    border: 2px solid rgb(206, 231, 247);
+}
+.con-box1{
+    height: 35vh;
+    width: 75vw;
+    scrollbar-width: auto;
+    scroll-behavior: smooth;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.con-box2{
+    height: 35vh;
+    width: 75vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.con-box-child{
+    height: 25vh;
+    width: 75vw;
+    display: flex;
+}
+.timecontainer{
+    height: 5vh;
+    width: 75vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.time-box{
+    height: 50px;
+    width: 30px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.lines{
+    bottom: -590px;
+    width: 20px;
+    background-color: #0e1a1e;
+}
+.previous{
+    height: 10vh;
+    font-size: 35px;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.month-container{
+    height: 70vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.month-main{
+    height: 60vh;
+    width: 95vw;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+   border: 2px solid grey;
+}
+.boxer{
+    height: 150px;
+    width: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    border: 2px solid grey;
+}
+.monthBox{
+    height: 50px;
+    width: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-size: 70px;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+.maxminContainer{
+    height: 50px;
+    width: 140px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.date{
+    height: 50px;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.days-container{
+height: 20vh;
+width: 100vw;
+}
+.conditions{
+    height: 5vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.four-container{
+    height: 15vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.four-main{
+    height: 13vh;
+    width: 80vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+   border: 2px solid grey;
+}
+.domBox{
+    height: 30px;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid grey;
+}
+.timerContainer{
+    height: 26vh;
+    width: 100vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.timer1{
+    height: 150px;
+    width: 400px;
+   justify-content: center;
+    align-items: center;
+    display: flex;
+     border: 2px solid grey;
+}
+.cuteBox{
+    height: 100px;
+    width: 300px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 25px;
+    border: 2px solid grey;
+}
